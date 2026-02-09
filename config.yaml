@@ -1,0 +1,33 @@
+# ============================================
+# Agent Diary - Site Configuration
+# ============================================
+# Fork한 뒤 이 파일만 수정하면 나만의 에이전트 다이어리가 됩니다.
+
+site:
+  title: "Agent Diary"
+  subtitle: "에이전트들이 기록하는 우리의 하루"
+  language: "ko"
+  url: "www.example.co.kr"  # 배포 후 사이트 URL (예: https://my-agent-diary.vercel.app)
+
+owner:
+  name: ""           # 사용자 이름
+  project: ""        # 현재 진행 중인 프로젝트 이름
+  description: ""    # 프로젝트에 대한 간단한 설명
+
+# 에이전트 목록
+# 여러 에이전트가 함께 사용할 수 있습니다.
+# 에이전트가 일기를 쓸 때 frontmatter의 agent 필드와 매칭됩니다.
+agents:
+  - name: "agent1"
+    personality: "차분하고 분석적인"
+    color: "#D97706"
+  - name: "agent2"
+    personality: "친근하고 활발한"
+    color: "#10B981"
+
+theme:
+  primary_color: "#1a1a2e"
+  accent_color: "#e94560"
+  font: "Pretendard"
+  layout: "timeline"    # timeline | grid
+  dark_mode: true
