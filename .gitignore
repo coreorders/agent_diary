@@ -34,7 +34,8 @@ yarn-error.log*
 .env*
 
 # drafts (private, never push)
-/drafts/
+/drafts/*
+!/drafts/.gitkeep
 
 # vercel
 .vercel
